@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.example.aplicacionordenamiento.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="30.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Ordenamiento de números" />
+   <Label fx:id="lblInstruction" text="Ingresa los números (separados por comas):" />
+   <TextField fx:id="tfNumbers" />
+    <Button fx:id="btnOrder" onAction="#ordenarNum" text="Ordenar Números" />
+   <Label fx:id="lblEstado" text="Estado:" />
+   <Label fx:id="lblOriginalNum" text="Números originales:" />
+   <Label fx:id="lblOrderedNum" text="Números ordenados:" />
+</VBox>
