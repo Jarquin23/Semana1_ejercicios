@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.example.busquedaenarreglo.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" />
+   <Label fx:id="lblInstruction" text="Escriba el número a buscar" />
+   <TextField fx:id="tfNumber" onAction="#buscarNumero" />
+    <Button fx:id="btnSearch" onAction="#buscarNumero" text="Buscar" />
+   <Label fx:id="lblEstado" text="Esatdo" />
+   <Label fx:id="lblResult" text="Resultado" />
+   <Label fx:id="lblPosition" text="Posición" />
+   <Label fx:id="lblQuantity" text="Cantidad" />
+</VBox>
