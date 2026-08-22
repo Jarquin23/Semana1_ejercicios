@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="464.0" prefWidth="239.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.listaestudiantes.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Lista de estudiantes" />
+   <Label fx:id="lblQuantity" text="Cantidad de estudiantes: 0" />
+   <Label fx:id="lblAddInstruction" text="Agregar estudiante:" />
+   <TextField fx:id="txName" />
+    <Button fx:id="btnAdd" onAction="#agregarEstudiante" text="Agregar" />
+   <Label fx:id="lblSearchInstruction" text="Buscar estudiante" />
+   <TextField fx:id="txSearch" />
+   <Button fx:id="btnSearch" mnemonicParsing="false" text="Buscar" onAction="#buscarEstudiante"/>
+   <Label fx:id="lblDeleteInstruction" text="Eliminar estudiante" />
+   <TextField fx:id="txDelete" />
+   <Button fx:id="btnDelete" mnemonicParsing="false" text="Eliminar" onAction="#eliminarEstudiante"/>
+   <Label fx:id="lblState" text="Estado: Esperando acción..." />
+   <Label fx:id="lblList" text="Lista: (vacía)" />
+</VBox>
