@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="12.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.inventario.HelloController">
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Inventario" />
+   <Label fx:id="lblResumen" text="Produtos: 0 | Valor total: $0.00" />
+   <Label text="───────────────────────" />
+   <Label text="Agregar producto" />
+   <Label text="Nombre" />
+   <TextField fx:id="txAddName" />
+   <Label text="Cantidad" />
+   <TextField fx:id="txAddQuantity" />
+   <Label text="Precio" />
+   <TextField fx:id="txAddPrice" />
+    <Button fx:id="btnAdd" onAction="#agregarProducto" text="Agregar" />
+   <Label text="───────────────────────" />
+   <Label text="Buscar producto" />
+   <Label text="Nombre a buscar" />
+   <TextField fx:id="txSearch" />
+   <Button fx:id="btnSearch" onAction="#buscarProducto" text="Buscar" />
+   <Label text="───────────────────────" />
+   <Label text="Modificar cantidad" />
+   <Label text="Nombre del producto" />
+   <TextField fx:id="txModifyName" />
+   <Label text="Nueva cantidad" />
+   <TextField fx:id="txModifyQuantity" />
+   <Button fx:id="btnModify" onAction="#modificarCantidad" text="Modificar" />
+   <Label text="───────────────────────" />
+   <Label text="Eliminar producto" />
+   <Label text="Nombre a eliminar" />
+   <TextField fx:id="txDelete" />
+   <Button fx:id="btnDelete" onAction="#eliminarProducto" text="Eliminar" />
+   <Label text="───────────────────────" />
+   <Label fx:id="lblState" text="Estado: esperando acción..." />
+   <Label fx:id="lblList" text="Lista de productos: \n (vacía)" />
+</VBox>
