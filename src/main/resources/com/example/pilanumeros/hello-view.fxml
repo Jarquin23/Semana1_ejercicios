@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pilanumeros.HelloController">
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Pila de números" />
+   <Label fx:id="lblInfo" text="Tamaño: 0 | Vacía= Sí" />
+   <Label text="Número:" />
+   <TextField fx:id="txNumber" />
+   <HBox alignment="CENTER" prefHeight="100.0" prefWidth="330.0" spacing="15.0">
+      <children>
+          <Button fx:id="btnPush" onAction="#push" text="Push" />
+         <Button fx:id="btnPop" onAction="#pop" text="Pop" />
+         <Button fx:id="btnPeek" onAction="#peek" text="Peek" />
+      </children>
+   </HBox>
+   <Button fx:id="btnshow" onAction="#mostrarPila" text="Mostrar pila" />
+   <Label fx:id="lblStatus" text="Estado: esperando acción..." />
+   <Label text="Pila" />
+   <Label fx:id="lblPila" text="(vacía)" />
+</VBox>
