@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.historialoperaciones.HelloController">
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Calculadora con historial" />
+   <Label text="Número 1" />
+   <TextField fx:id="txNum1" />
+   <Label text="Número 2" />
+   <TextField fx:id="txNum2" />
+   <HBox alignment="CENTER" prefHeight="112.0" prefWidth="513.0" spacing="15.0">
+      <children>
+          <Button fx:id="btnSuma" onAction="#sumar" text="Sumar" />
+         <Button fx:id="btnResta" onAction="#restar" text="Restar" />
+         <Button fx:id="btnMultiplicacion" onAction="#multiplicar" text="Multiplicar" />
+         <Button fx:id="btnDivision" onAction="#dividir" text="Division" />
+      </children>
+   </HBox>
+   <Label alignment="TOP_CENTER" text="Resultado" />
+   <Label fx:id="lblResult" text="0.00" />
+   <Button fx:id="btnHistory" onAction="#mostrarHistorial" text="Mostrar Historial" />
+   <Label fx:id="lblStatus" text="Estado: esperando acción..." />
+   <Label text="Historial" />
+   <Label fx:id="lblHistory" text="(sin operaciones)" />
+</VBox>
