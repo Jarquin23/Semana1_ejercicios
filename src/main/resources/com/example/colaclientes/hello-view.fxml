@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.colaclientes.HelloController">
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Cola de clientes" />
+   <Label fx:id="lblQuantity" text="Clientes en cola: 0" />
+   <Label text="Nombre del cliente:" />
+   <TextField fx:id="txClient" />
+   <HBox alignment="CENTER" prefHeight="68.0" prefWidth="706.0" spacing="15.0">
+      <children>
+          <Button fx:id="btnAdd" onAction="#agregarCliente" text="Agregar cliente" />
+         <Button fx:id="btnServe" onAction="#atenderCliente" text="Atender" />
+         <Button fx:id="btnNextClient" onAction="#mostrarSiguiente" text="Siguiente" />
+      </children>
+   </HBox>
+   <Button fx:id="btnShowQueue" mnemonicParsing="false" text="Mostrar cola" />
+   <Label fx:id="lblStatus" text="Estado: esperando acción..." />
+   <Label fx:id="lblQueue" text="Cola:" />
+</VBox>
