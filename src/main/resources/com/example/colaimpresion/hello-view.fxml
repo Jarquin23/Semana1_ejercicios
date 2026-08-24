@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.example.colaimpresion.HelloController">
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Cola de Impresión" />
+   <Label fx:id="lblPendingDocs" text="Documentos pendientes:" />
+   <Label text="Nombre del documento:" />
+   <TextField fx:id="txDocument" />
+   <HBox alignment="CENTER" prefHeight="114.0" prefWidth="456.0" spacing="15.0">
+      <children>
+          <Button fx:id="btnAdd" onAction="#agregarDocumento" text="Agregar Documento" />
+         <Button fx:id="btnPrint" onAction="#imprimirDocumento" text="Imprimir" />
+         <Button fx:id="btnNext" onAction="#mostrarSiguiente" text="Siguiente" />
+      </children>
+   </HBox>
+   <Button fx:id="btnShowQueue" onAction="#mostrarCola" text="Mostrar cola" />
+   <Label fx:id="lblStatus" text="Estado: esperando acción..." />
+   <Label text="Cola de impresión" />
+   <Label fx:id="lblQueue" text="(vacía)" />
+</VBox>
