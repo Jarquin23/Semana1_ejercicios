@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.example.appverificador.HelloController">
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Verificador de paréntesis" />
+   <Label text="Expresión" />
+   <TextField fx:id="txExpression" />
+   <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="15.0">
+      <children>
+          <Button fx:id="btnVerify" onAction="#verificar" text="Verificar" />
+         <Button fx:id="btnClean" onAction="#limpiar" text="Limpiar" />
+      </children>
+   </HBox>
+   <Label fx:id="lblStatus" text="Estado: esperando expresión..." />
+   <Label fx:id="lblResult" text="(esperando verificación)" />
+   <Label text="Detalle de la verificación" />
+   <Label fx:id="lblDetails" text="(sin detalles)" />
+</VBox>
