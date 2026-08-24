@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.invertirtexto.HelloController">
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Invertir texto con pila" />
+   <Label text="Texto original" />
+   <TextField fx:id="txOriginalText" />
+   <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="15.0">
+      <children>
+          <Button fx:id="btnInvert" onAction="#invertir" text="Invertir" />
+         <Button fx:id="btnClean" onAction="#limpiar" text="Limpiar" />
+      </children>
+   </HBox>
+   <Label fx:id="lblStatus" text="Estado: esperando texto..." />
+   <Label fx:id="lblResult" text="Texto original: (esperando)\nTexto invertido: (esperando)" />
+   <Label text="Proceso de inversión" />
+   <Label fx:id="lblProcess" text="(sin proceso)" />
+</VBox>
