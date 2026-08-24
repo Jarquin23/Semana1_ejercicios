@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.example.colabanco.HelloController">
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Sistema de Turnos" />
+   <Label fx:id="lblPending" text="Turnos pendientes: 0" />
+    <Button fx:id="btnGenerate" onAction="#generarTurno" text="Generar Turno" />
+   <Button fx:id="btnCall" onAction="#llamarTurno" text="Llamar Turno" />
+   <Button fx:id="btnShowNext" onAction="#mostrarSiguiente" text="Mostrar Siguiente" />
+   <Button fx:id="btnQueue" onAction="#mostrarCola" text="Mostrar Cola" />
+   <Label fx:id="lblStatus" text="Estado: esperando acción" />
+   <Label fx:id="lblLastTurn" text="Último turno generado (ninguno) " />
+   <Label fx:id="lblNextTurn" text="Próximo turno en cola: (ninguno)" />
+   <Label fx:id="lblTurnQueue" text="Cola de Turnos" />
+   <Label fx:id="lblQueue" text="(vacía)" />
+</VBox>
