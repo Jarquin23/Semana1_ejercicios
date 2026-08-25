@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.sistematurnos.HelloController">
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Sistema de turnos" />
+   <Label fx:id="lblStadistics" text="Clientes en cola: 0 | Atendidos: 0" />
+   <Label text="Nombre del cliente:" />
+   <TextField fx:id="txClientName" />
+   <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="15.0">
+      <children>
+          <Button fx:id="btnRegister" onAction="#registrarCliente" text="Registrar" />
+         <Button fx:id="btnServe" onAction="#atenderCliente" text="Atender" />
+      </children>
+   </HBox>
+   <Button fx:id="btnShow" onAction="#mostrarPendientes" text="Mostrar pendientes" />
+   <Label fx:id="lblStatus" text="Estado: esperando acción..." />
+   <Label text="Clientes pendientes" />
+   <Label fx:id="lblPending" text="(sin clientes)" />
+   <Label text="Historial de atendidos:" />
+   <Label fx:id="lblHistory" text="(sin clientes atendidos)" />
+</VBox>
