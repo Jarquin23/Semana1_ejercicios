@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" cache="true" spacing="15.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.sistemaventas.HelloController">
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Sistema de Ventas" />
+   <Label text="Agregar Producto" />
+   <Label fx:id="lblProduct" text="Producto:" />
+   <TextField fx:id="txProduct" />
+   <Label text="Cantidad:" />
+   <TextField fx:id="txQuantity" />
+   <Label text="Precio unitario:" />
+   <TextField fx:id="txUnitPrice" />
+    <Button fx:id="btnAdd" onAction="#agregarProducto" text="Agregar Producto" />
+   <Label text="Productos agregados:" />
+   <Label fx:id="lblProducts" text="(sin productos)" />
+   <Label text="Resumen de venta:" />
+   <Label fx:id="lblSubtotal" text="Subtotal: $0.00" />
+   <Label fx:id="lblDiscount" text="Descuento (0%): $0.00" />
+   <Label fx:id="lblIVA" text="IVA (13%): $0.00" />
+   <Label fx:id="lblTotal" text="Total: $0.00" />
+   <Button fx:id="btnClean" onAction="#limpiar" text="Limpiar venta" />
+   <Label fx:id="lblStatus" text="Estado: esperando acción..." />
+</VBox>
