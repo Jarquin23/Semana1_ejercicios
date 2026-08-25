@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.editor.HelloController">
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Editor con deshacer y rehacer" />
+   <Label fx:id="lblEstados" text="Estados guardados: 1" />
+   <Label text="Texto:" />
+   <TextArea fx:id="taText" prefHeight="200.0" prefWidth="200.0" wrapText="true" />
+   <HBox alignment="CENTER" prefHeight="109.0" prefWidth="369.0" spacing="15.0">
+      <children>
+         <Button fx:id="btnSave" onAction="#guardarCambio" text="Guardar" />
+         <Button fx:id="btnUndo" onAction="#deshacer" text="Deshacer" />
+         <Button fx:id="btnReDo" onAction="#rehacer" text="Rehacer" />
+      </children>
+   </HBox>
+    <Button fx:id="btnClean" onAction="#limpiar" text="Limpiar editor" />
+   <Label fx:id="lblStatus" text="Estado: esperando acción.." />
+   <Label text="Historial de cambios" />
+   <Label fx:id="lblHistory" text="1) \&quot;\&quot;&quot;" />
+   <Label text="Estado de pilas:" />
+   <Label fx:id="lblStack" text="Deshacer: 1 estados | Rehacer: 0 estados" />
+</VBox>
