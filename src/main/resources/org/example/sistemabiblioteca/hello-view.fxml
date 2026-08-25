@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.sistemabiblioteca.HelloController">
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label fx:id="welcomeText" text="Sistema de Bibliotca" />
+   <Label fx:id="lblAvailable" text="Libros disponibles: 0/0" />
+   <Label text="Registrar Libro" />
+   <Label fx:id="lblTitle" text="Título:" />
+   <TextField fx:id="txTitle" />
+   <Label fx:id="lblAutor" text="Autor:" />
+   <TextField fx:id="txAutor" />
+   <Label fx:id="lblYear" text="Año:" />
+   <TextField fx:id="txYear" />
+    <Button fx:id="btnRegister" onAction="#registrarLibro" text="Registrar Libro" />
+   <Label text="───────────────────────" />
+   <Label text="Buscar Libro" />
+   <Label text="Título:" />
+   <TextField fx:id="txSearch" />
+   <Button fx:id="btnSearch" onAction="#buscarLibro" text="Buscar" />
+   <Label text="───────────────────────" />
+   <Label text="Prestar / Devolver" />
+   <Label text="Título:" />
+   <TextField fx:id="txBorrow" />
+   <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="15.0">
+      <children>
+         <Button fx:id="btnBorrow" onAction="#prestarLibro" text="Prestar" />
+         <Button fx:id="btnReturn" onAction="#devolverLibro" text="Devolver" />
+      </children>
+   </HBox>
+   <Label text="───────────────────────" />
+   <Label fx:id="lblStatus" text="Estado: esperando acción..." />
+   <Label text="Lista de Libros" />
+   <Label fx:id="lblList" text="(sin libros)" />
+</VBox>
